@@ -57,4 +57,22 @@ F1-Score: 0.6933,
 
 To explore big data processing techniques and machine learning methods for analyzing supply chain operations and predicting late delivery risks.
 
+ 📸 Project Screenshots
+
+ 1. Dataset Loading and Processing
+
+![Project Dashboard](Screenshot%202026-12-25%20121903.png)
+
+ 2.Spark SQL Analysis
+
+![Dataset Loading](Screenshot%202026-12-25%20122005.png)
+
+3. Machine Learning Model Comparison
+
+![Spark SQL Analysis](Screenshot%202026-12-25%20122056.png)
+
+4. Project Dashboard
+   
+![Model Comparison](Screenshot%202026-12-25%20122933.png)
+
 Developed as an academic Big Data project.
